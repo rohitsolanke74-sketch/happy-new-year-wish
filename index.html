@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Universe For Prachi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="stars"></canvas>
+  <canvas id="fireworks"></canvas>
+
+  <button id="musicBtn" class="music-btn">♫ Music OFF</button>
+
+  <main id="app">
+
+    <section class="screen active" id="intro">
+      <div class="content">
+        <div class="tiny-label">✦ A SPECIAL LITTLE SURPRISE ✦</div>
+        <p class="eyebrow">MADE WITH A LITTLE EXTRA LOVE</p>
+        <h1 class="intro-title">Hey,<br><span>Prachi.</span></h1>
+        <p class="subtitle">I made a little universe just for you...</p>
+        <button class="main-btn" onclick="startExperience()">Enter Your Universe ✨</button>
+        <p class="bottom-note">A new year • A new chapter • More memories</p>
+      </div>
+    </section>
+
+    <section class="screen" id="message">
+      <div class="content">
+        <div class="tiny-label">A LITTLE MESSAGE FOR YOU</div>
+        <h1 class="section-title">To My <span>Bestie</span> 💜</h1>
+        <h2 class="name-title">P R A C H I</h2>
+
+        <div class="glass-card">
+          <p>Before this year ends, I just want to say that I'm genuinely grateful to have you in my life.</p>
+          <p>Thank you for all the conversations, random talks, laughs and little memories we've shared.</p>
+          <p>Some people make ordinary days special, and I'm glad our friendship is one of those things I get to cherish.</p>
+        </div>
+
+        <button class="main-btn" onclick="showScreen('wishes')">There's More For You ✨</button>
+      </div>
+    </section>
+
+    <section class="screen" id="wishes">
+      <div class="content">
+        <div class="tiny-label">MY WISHES FOR YOUR 2027</div>
+        <h1 class="section-title">A Year Full Of <span>Magic</span></h1>
+
+        <div class="wish-grid">
+          <div class="glass-card wish-card">
+            <div class="wish-icon">🌸</div>
+            <h3>Happiness</h3>
+            <p>May your smile never run out of reasons.</p>
+          </div>
+
+          <div class="glass-card wish-card">
+            <div class="wish-icon">✨</div>
+            <h3>Success</h3>
+            <p>May every dream slowly become reality.</p>
+          </div>
+
+          <div class="glass-card wish-card">
+            <div class="wish-icon">🕊️</div>
+            <h3>Peace</h3>
+            <p>May your mind find calm and comfort.</p>
+          </div>
+
+          <div class="glass-card wish-card">
+            <div class="wish-icon">💜</div>
+            <h3>Memories</h3>
+            <p>May we create countless beautiful memories.</p>
+          </div>
+        </div>
+
+        <button class="main-btn" onclick="showScreen('fireworksScreen')">Let's Celebrate! 🎆</button>
+      </div>
+    </section>
+
+    <section class="screen" id="fireworksScreen">
+      <div class="content">
+        <div class="tiny-label">A BRAND NEW BEGINNING</div>
+        <h1 class="celebration-title">Hello,<br><span>2027!</span></h1>
+        <p class="subtitle">May this year be filled with happiness, beautiful surprises and unforgettable moments.</p>
+        <button class="main-btn" onclick="showScreen('promises')">One More Thing ❤️</button>
+      </div>
+    </section>
+
+    <section class="screen" id="promises">
+      <div class="content">
+        <div class="tiny-label">A FEW LITTLE PROMISES</div>
+        <h1 class="section-title">Friendship <span>Promises</span> 💜</h1>
+
+        <div class="glass-card promise-card">
+          <p>✦ I'll always respect our friendship.</p>
+          <p>✦ I'll listen whenever you need someone to talk to.</p>
+          <p>✦ I'll support you in your good and difficult times.</p>
+          <p>✦ I'll never judge you for being yourself.</p>
+          <p>✦ And I'll always wish the best for you.</p>
+        </div>
+
+        <button class="main-btn" onclick="showScreen('toast')">Cheers To Us 🥂</button>
+      </div>
+    </section>
+
+    <section class="screen" id="toast">
+      <div class="content">
+        <div class="tiny-label">HERE'S TO MORE MEMORIES</div>
+        <h1 class="celebration-title">Cheers To<br><span>New Memories!</span></h1>
+        <p class="subtitle">New adventures, new stories and another year of friendship.</p>
+        <button class="main-btn" onclick="showScreen('final')">One Last Surprise ❤️</button>
+      </div>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="content">
+
+        <div class="tiny-label">✦ ONE LAST THING, PRACHI ✦</div>
+        <h1 class="section-title">HAPPY NEW YEAR <span>2027</span></h1>
+        <h2 class="name-title">Dear Prachi ❤️</h2>
+
+        <div class="glass-card final-card">
+          <p>Some people make ordinary moments special just by being there. I'm genuinely grateful for all the memories, laughs and conversations we've shared.</p>
+
+          <p>I hope 2027 gives you countless reasons to smile, endless happiness and everything you've been wishing for.</p>
+
+          <p>And one thing I really want to tell you... Please overthink a little less and don't take unnecessary tension. Life mein kabhi bhi koi problem ho, chahe chhoti ho ya badi, you can always talk to me.</p>
+
+          <p>Don't keep everything to yourself. I'll listen without judging you. You don't have to pretend that everything is okay all the time.</p>
+
+          <p>No tension, okay? Take care of yourself, stay happy and never stop smiling. I genuinely hope this year is kinder and happier for you.</p>
+
+          <p>No matter how busy life gets, I hope we keep making beautiful memories together.</p>
+
+          <h3>Happy New Year 2027, Prachi! ❤️</h3>
+          <p class="signature">Always wishing the best for you ✨</p>
+        </div>
+
+        <div class="heart-caption">A LITTLE HEART, JUST FOR YOU ❤️</div>
+
+        <div class="glass-card feedback-card">
+          <div class="tiny-label">YOUR TURN NOW</div>
+
+          <h2>One Honest Question...</h2>
+
+          <p>
+            Now that I've come into your life, how do you honestly feel
+            about our friendship? I really want to know.
+          </p>
+
+          <textarea
+            id="honestAnswer"
+            placeholder="Write whatever you genuinely feel... No pressure ❤️"
+            rows="5"
+            maxlength="1500"></textarea>
+
+          <button class="main-btn" onclick="sendHonestAnswer()">
+            Send My Honest Answer ❤️
+          </button>
+
+          <p id="feedbackResponse"></p>
+
+          <p class="bottom-note">
+            Your honest words matter. No pressure, just be yourself. 💜
+          </p>
+        </div>
+
+        <p class="bottom-note">Made with ✦ for Prachi</p>
+
+        <button class="main-btn" onclick="restartExperience()">
+          ↻ Experience Again
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
